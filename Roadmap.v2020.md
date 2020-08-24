@@ -15,8 +15,12 @@
 - [ ] User mode: for normal users
    - [ ] transfer directly: flow on the chain
 - [ ] ETH support: web3.js
+   - [ ] copy address (Open your own wallet **manually**)
+   - [ ] call/open wallet extension of the browser
    - [ ] transfer to another address
 - [ ] Bitcoin support
+   - [ ] copy address (Open your own wallet **manually**)
+   - [ ] call/open wallet extension of the browser
    - [ ] transfer to another address
 
 
