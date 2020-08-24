@@ -1,0 +1,39 @@
+## Common
+- [ ] Creator mode: for owner/creator of the website
+   - [ ] Add currency with address: the address will contains all money including consumed and locked (users will consume in the future).
+      - consumed money: already blonged to the website owner/creator
+      - locked: users' balance
+- [ ] User mode: for normal users
+   - [ ] add address of some currency, set tooltip name
+- [ ] ETH support: web3.js
+   - [ ] parse trasaction to restore the recharge action if the balance in PayHub didn't update.
+- [ ] Bitcoin support
+   - [ ] parse trasaction to restore the recharge action if the balance in PayHub didn't update.
+
+## P2P mode #fees
+~~ - [ ] Creator mode: for owner/creator of the website~~
+- [ ] User mode: for normal users
+   - [ ] transfer directly: flow on the chain
+- [ ] ETH support: web3.js
+   - [ ] transfer to another address
+- [ ] Bitcoin support
+   - [ ] transfer to another address
+
+
+## Platform center mode #no-fees
+Money flows in the platform. So there is no fees while transfer to other users until you withdraw to your address.
+- [ ] Creator mode: for owner/creator of the website
+   - [ ] withdraw deposit( transfer the consumed money to other addresses): platform -> the chain
+- [ ] User mode: for normal users
+   - [ ] recharge: the chain -> platform
+   - [ ] withdraw deposit( transfer to this address from payhub): platform -> the chain
+   - [ ] transfer: flows in platform
+- [ ] ETH support: web3.js
+   - [ ] recharge
+   - [ ] withdraw deposit
+- [ ] Bitcoin support
+   - [ ] recharge
+   - [ ] withdraw deposit
+
+## Maintenance
+- [ ] Create a DAO: molochdao || aragon
