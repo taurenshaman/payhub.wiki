@@ -1,3 +1,6 @@
+## Single HTML page (for static websites)
+- [x] HTML + Metro + Vue. ([THML file](https://github.com/taurenshaman/payhub/blob/master/src/SinglePages/Vue%2BMetro.html)) #20201202
+
 ## Common
 - [ ] Creator mode: for owner/creator of the website
    - [ ] Add currency with address: the address will contains all money including consumed and locked (users will consume in the future).
